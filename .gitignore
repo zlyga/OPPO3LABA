@@ -1,0 +1,47 @@
+# Файлы Visual Studio
+[Bb]in/
+[Oo]bj/
+*.user
+*.aps
+*.pch
+*.ncb
+*.suo
+*.tlb
+*.tlh
+*.bak
+*.cache
+*.ilk
+*.log
+*.lib
+*.sbr
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.VC.opendb
+
+# Папки сборки
+x64/
+x86/
+[Dd]ebug/
+[Rr]elease/
+[Dd]ebugPublic/
+
+# Файлы решения Visual Studio
+*.sln
+*.vcxproj
+*.vcxproj.filters
+
+# Папка Visual Studio
+.vs/
+
+# Папка NuGet
+packages/
+
+# Системные файлы
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# Файлы отладки
+*.pdb
+*.idb
